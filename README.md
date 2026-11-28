@@ -2,9 +2,7 @@
 
 # Interactive Calculator & Unit Converter
 
-**Project:** InternCircle Project 01 – Python Programming  
-**Language:** Python 3.10 or newer  
-**Type:** Command-line (CLI) application
+
 
 ## Overview
 
@@ -115,8 +113,6 @@ Try the following cases before submission:
 
 The currency values in `calculator.py` are approximate sample rates for demonstration. They may be outdated and should not be treated as financial or trading rates. This project does not fetch exchange rates from an online service.
 
-## Author
 
-Add your name, college, course, or other submission details here if required.
 
 
